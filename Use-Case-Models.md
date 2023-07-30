@@ -9,3 +9,4 @@
 
 ## Use Case Diagram
 
+![Usecase Mintle](https://github.com/mintle-dapp/Mintle/assets/49038742/2d9eebd5-efc0-4724-b9b1-00b3f53d1c9f)
